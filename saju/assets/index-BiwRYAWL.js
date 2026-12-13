@@ -16,15 +16,15 @@
   <canvas class="petals" aria-hidden="true"></canvas>
   <div class="splash-veil" aria-hidden="true"></div>
 </div>
+<p class="splash-top">梅花書齋 · 매화서재</p>
 <div class="splash-content">
-  <p class="splash-eyebrow">梅花書齋 · 매화서재</p>
   <div class="fan-stage">
     <svg class="fan" viewBox="0 0 380 232" aria-hidden="true">
       <defs>
         <linearGradient id="fanPaper" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#FEFAF0"/>
-          <stop offset="56%" stop-color="#F7EFDE"/>
-          <stop offset="100%" stop-color="#E8D9BE"/>
+          <stop offset="0" stop-color="#FCF6E8"/>
+          <stop offset="56%" stop-color="#F5EBd8"/>
+          <stop offset="100%" stop-color="#E2D2B4"/>
         </linearGradient>
         <linearGradient id="fanEdge" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stop-color="#8C7A5E" stop-opacity=".55"/>
